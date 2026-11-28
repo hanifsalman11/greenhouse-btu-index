@@ -1153,5 +1153,38 @@
     "u_val": 0.58,
     "cfm": 1430,
     "date": "2026-11-28"
+  },
+  {
+    "greenhouse_name": "10×16 Ft Greenhouse (6mm Twin-Wall Polycarbonate) at 65°F Delta-T (Sub-Zero Winter)",
+    "slug": "1016-ft-greenhouse-6mm-twin-wall-polycarbonate-at-65f-delta-t-sub-zero-winter-btu-fan-calculator",
+    "title": "10×16 Ft Greenhouse (6mm Twin-Wall Polycarbonate) at 65°F Delta-T (Sub-Zero Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (22,700 BTU/hr / 6.7 kW across 510 sq ft of 6mm Twin-Wall Polycarbonate), 1,430 CFM exhaust shutter fan, and passive water barrels for 10×16 Ft Greenhouse (6mm Twin-Wall Polycarbonate) at 65°F Delta-T (Sub-Zero Winter).",
+    "btu": 22700,
+    "kw": 6.7,
+    "u_val": 0.58,
+    "cfm": 1430,
+    "date": "2026-11-28"
+  },
+  {
+    "greenhouse_name": "10×16 Ft Greenhouse (8mm Twin-Wall Polycarbonate) at 35°F Delta-T (Mild Winter)",
+    "slug": "1016-ft-greenhouse-8mm-twin-wall-polycarbonate-at-35f-delta-t-mild-winter-btu-fan-calculator",
+    "title": "10×16 Ft Greenhouse (8mm Twin-Wall Polycarbonate) at 35°F Delta-T (Mild Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (11,000 BTU/hr / 3.2 kW across 510 sq ft of 8mm Twin-Wall Polycarbonate), 1,430 CFM exhaust shutter fan, and passive water barrels for 10×16 Ft Greenhouse (8mm Twin-Wall Polycarbonate) at 35°F Delta-T (Mild Winter).",
+    "btu": 11000,
+    "kw": 3.2,
+    "u_val": 0.52,
+    "cfm": 1430,
+    "date": "2026-11-28"
+  },
+  {
+    "greenhouse_name": "10×16 Ft Greenhouse (8mm Twin-Wall Polycarbonate) at 50°F Delta-T (Freezing Winter)",
+    "slug": "1016-ft-greenhouse-8mm-twin-wall-polycarbonate-at-50f-delta-t-freezing-winter-btu-fan-calculator",
+    "title": "10×16 Ft Greenhouse (8mm Twin-Wall Polycarbonate) at 50°F Delta-T (Freezing Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (15,600 BTU/hr / 4.6 kW across 510 sq ft of 8mm Twin-Wall Polycarbonate), 1,430 CFM exhaust shutter fan, and passive water barrels for 10×16 Ft Greenhouse (8mm Twin-Wall Polycarbonate) at 50°F Delta-T (Freezing Winter).",
+    "btu": 15600,
+    "kw": 4.6,
+    "u_val": 0.52,
+    "cfm": 1430,
+    "date": "2026-11-28"
   }
 ]
