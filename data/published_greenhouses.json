@@ -1417,5 +1417,38 @@
     "u_val": 1.13,
     "cfm": 2260,
     "date": "2026-12-04"
+  },
+  {
+    "greenhouse_name": "12×20 Ft Greenhouse (Single Tempered Glass) at 65°F Delta-T (Sub-Zero Winter)",
+    "slug": "1220-ft-greenhouse-single-tempered-glass-at-65f-delta-t-sub-zero-winter-btu-fan-calculator",
+    "title": "12×20 Ft Greenhouse (Single Tempered Glass) at 65°F Delta-T (Sub-Zero Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (60,000 BTU/hr / 17.6 kW across 692 sq ft of Single Tempered Glass), 2,260 CFM exhaust shutter fan, and passive water barrels for 12×20 Ft Greenhouse (Single Tempered Glass) at 65°F Delta-T (Sub-Zero Winter).",
+    "btu": 60000,
+    "kw": 17.6,
+    "u_val": 1.13,
+    "cfm": 2260,
+    "date": "2026-12-04"
+  },
+  {
+    "greenhouse_name": "12×20 Ft Greenhouse (Double-Inflated 6-Mil Poly Film) at 35°F Delta-T (Mild Winter)",
+    "slug": "1220-ft-greenhouse-double-inflated-6-mil-poly-film-at-35f-delta-t-mild-winter-btu-fan-calculator",
+    "title": "12×20 Ft Greenhouse (Double-Inflated 6-Mil Poly Film) at 35°F Delta-T (Mild Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (20,000 BTU/hr / 5.9 kW across 692 sq ft of Double-Inflated 6-Mil Poly Film), 2,260 CFM exhaust shutter fan, and passive water barrels for 12×20 Ft Greenhouse (Double-Inflated 6-Mil Poly Film) at 35°F Delta-T (Mild Winter).",
+    "btu": 20000,
+    "kw": 5.9,
+    "u_val": 0.7,
+    "cfm": 2260,
+    "date": "2026-12-04"
+  },
+  {
+    "greenhouse_name": "12×20 Ft Greenhouse (Double-Inflated 6-Mil Poly Film) at 50°F Delta-T (Freezing Winter)",
+    "slug": "1220-ft-greenhouse-double-inflated-6-mil-poly-film-at-50f-delta-t-freezing-winter-btu-fan-calculator",
+    "title": "12×20 Ft Greenhouse (Double-Inflated 6-Mil Poly Film) at 50°F Delta-T (Freezing Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (28,600 BTU/hr / 8.4 kW across 692 sq ft of Double-Inflated 6-Mil Poly Film), 2,260 CFM exhaust shutter fan, and passive water barrels for 12×20 Ft Greenhouse (Double-Inflated 6-Mil Poly Film) at 50°F Delta-T (Freezing Winter).",
+    "btu": 28600,
+    "kw": 8.4,
+    "u_val": 0.7,
+    "cfm": 2260,
+    "date": "2026-12-04"
   }
 ]
