@@ -1549,5 +1549,38 @@
     "u_val": 0.46,
     "cfm": 3360,
     "date": "2026-12-06"
+  },
+  {
+    "greenhouse_name": "14×24 Ft Greenhouse (10mm Twin-Wall Polycarbonate) at 65°F Delta-T (Sub-Zero Winter)",
+    "slug": "1424-ft-greenhouse-10mm-twin-wall-polycarbonate-at-65f-delta-t-sub-zero-winter-btu-fan-calculator",
+    "title": "14×24 Ft Greenhouse (10mm Twin-Wall Polycarbonate) at 65°F Delta-T (Sub-Zero Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (31,800 BTU/hr / 9.3 kW across 902 sq ft of 10mm Twin-Wall Polycarbonate), 3,360 CFM exhaust shutter fan, and passive water barrels for 14×24 Ft Greenhouse (10mm Twin-Wall Polycarbonate) at 65°F Delta-T (Sub-Zero Winter).",
+    "btu": 31800,
+    "kw": 9.3,
+    "u_val": 0.46,
+    "cfm": 3360,
+    "date": "2026-12-06"
+  },
+  {
+    "greenhouse_name": "14×24 Ft Greenhouse (Single Tempered Glass) at 35°F Delta-T (Mild Winter)",
+    "slug": "1424-ft-greenhouse-single-tempered-glass-at-35f-delta-t-mild-winter-btu-fan-calculator",
+    "title": "14×24 Ft Greenhouse (Single Tempered Glass) at 35°F Delta-T (Mild Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (42,100 BTU/hr / 12.3 kW across 902 sq ft of Single Tempered Glass), 3,360 CFM exhaust shutter fan, and passive water barrels for 14×24 Ft Greenhouse (Single Tempered Glass) at 35°F Delta-T (Mild Winter).",
+    "btu": 42100,
+    "kw": 12.3,
+    "u_val": 1.13,
+    "cfm": 3360,
+    "date": "2026-12-06"
+  },
+  {
+    "greenhouse_name": "14×24 Ft Greenhouse (Single Tempered Glass) at 50°F Delta-T (Freezing Winter)",
+    "slug": "1424-ft-greenhouse-single-tempered-glass-at-50f-delta-t-freezing-winter-btu-fan-calculator",
+    "title": "14×24 Ft Greenhouse (Single Tempered Glass) at 50°F Delta-T (Freezing Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (60,100 BTU/hr / 17.6 kW across 902 sq ft of Single Tempered Glass), 3,360 CFM exhaust shutter fan, and passive water barrels for 14×24 Ft Greenhouse (Single Tempered Glass) at 50°F Delta-T (Freezing Winter).",
+    "btu": 60100,
+    "kw": 17.6,
+    "u_val": 1.13,
+    "cfm": 3360,
+    "date": "2026-12-06"
   }
 ]
