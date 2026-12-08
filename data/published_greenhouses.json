@@ -1648,5 +1648,38 @@
     "u_val": 0.58,
     "cfm": 8800,
     "date": "2026-12-08"
+  },
+  {
+    "greenhouse_name": "20×40 Ft High-Tunnel (6mm Twin-Wall Polycarbonate) at 65°F Delta-T (Sub-Zero Winter)",
+    "slug": "2040-ft-high-tunnel-6mm-twin-wall-polycarbonate-at-65f-delta-t-sub-zero-winter-btu-fan-calculator",
+    "title": "20×40 Ft High-Tunnel (6mm Twin-Wall Polycarbonate) at 65°F Delta-T (Sub-Zero Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (78,500 BTU/hr / 23.0 kW across 1,765 sq ft of 6mm Twin-Wall Polycarbonate), 8,800 CFM exhaust shutter fan, and passive water barrels for 20×40 Ft High-Tunnel (6mm Twin-Wall Polycarbonate) at 65°F Delta-T (Sub-Zero Winter).",
+    "btu": 78500,
+    "kw": 23.0,
+    "u_val": 0.58,
+    "cfm": 8800,
+    "date": "2026-12-08"
+  },
+  {
+    "greenhouse_name": "20×40 Ft High-Tunnel (8mm Twin-Wall Polycarbonate) at 35°F Delta-T (Mild Winter)",
+    "slug": "2040-ft-high-tunnel-8mm-twin-wall-polycarbonate-at-35f-delta-t-mild-winter-btu-fan-calculator",
+    "title": "20×40 Ft High-Tunnel (8mm Twin-Wall Polycarbonate) at 35°F Delta-T (Mild Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (37,900 BTU/hr / 11.1 kW across 1,765 sq ft of 8mm Twin-Wall Polycarbonate), 8,800 CFM exhaust shutter fan, and passive water barrels for 20×40 Ft High-Tunnel (8mm Twin-Wall Polycarbonate) at 35°F Delta-T (Mild Winter).",
+    "btu": 37900,
+    "kw": 11.1,
+    "u_val": 0.52,
+    "cfm": 8800,
+    "date": "2026-12-08"
+  },
+  {
+    "greenhouse_name": "20×40 Ft High-Tunnel (8mm Twin-Wall Polycarbonate) at 50°F Delta-T (Freezing Winter)",
+    "slug": "2040-ft-high-tunnel-8mm-twin-wall-polycarbonate-at-50f-delta-t-freezing-winter-btu-fan-calculator",
+    "title": "20×40 Ft High-Tunnel (8mm Twin-Wall Polycarbonate) at 50°F Delta-T (Freezing Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (54,200 BTU/hr / 15.9 kW across 1,765 sq ft of 8mm Twin-Wall Polycarbonate), 8,800 CFM exhaust shutter fan, and passive water barrels for 20×40 Ft High-Tunnel (8mm Twin-Wall Polycarbonate) at 50°F Delta-T (Freezing Winter).",
+    "btu": 54200,
+    "kw": 15.9,
+    "u_val": 0.52,
+    "cfm": 8800,
+    "date": "2026-12-08"
   }
 ]
