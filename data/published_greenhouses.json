@@ -1714,5 +1714,38 @@
     "u_val": 0.46,
     "cfm": 8800,
     "date": "2026-12-09"
+  },
+  {
+    "greenhouse_name": "20×40 Ft High-Tunnel (10mm Twin-Wall Polycarbonate) at 65°F Delta-T (Sub-Zero Winter)",
+    "slug": "2040-ft-high-tunnel-10mm-twin-wall-polycarbonate-at-65f-delta-t-sub-zero-winter-btu-fan-calculator",
+    "title": "20×40 Ft High-Tunnel (10mm Twin-Wall Polycarbonate) at 65°F Delta-T (Sub-Zero Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (62,300 BTU/hr / 18.3 kW across 1,765 sq ft of 10mm Twin-Wall Polycarbonate), 8,800 CFM exhaust shutter fan, and passive water barrels for 20×40 Ft High-Tunnel (10mm Twin-Wall Polycarbonate) at 65°F Delta-T (Sub-Zero Winter).",
+    "btu": 62300,
+    "kw": 18.3,
+    "u_val": 0.46,
+    "cfm": 8800,
+    "date": "2026-12-10"
+  },
+  {
+    "greenhouse_name": "20×40 Ft High-Tunnel (Single Tempered Glass) at 35°F Delta-T (Mild Winter)",
+    "slug": "2040-ft-high-tunnel-single-tempered-glass-at-35f-delta-t-mild-winter-btu-fan-calculator",
+    "title": "20×40 Ft High-Tunnel (Single Tempered Glass) at 35°F Delta-T (Mild Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (82,400 BTU/hr / 24.2 kW across 1,765 sq ft of Single Tempered Glass), 8,800 CFM exhaust shutter fan, and passive water barrels for 20×40 Ft High-Tunnel (Single Tempered Glass) at 35°F Delta-T (Mild Winter).",
+    "btu": 82400,
+    "kw": 24.2,
+    "u_val": 1.13,
+    "cfm": 8800,
+    "date": "2026-12-10"
+  },
+  {
+    "greenhouse_name": "20×40 Ft High-Tunnel (Single Tempered Glass) at 50°F Delta-T (Freezing Winter)",
+    "slug": "2040-ft-high-tunnel-single-tempered-glass-at-50f-delta-t-freezing-winter-btu-fan-calculator",
+    "title": "20×40 Ft High-Tunnel (Single Tempered Glass) at 50°F Delta-T (Freezing Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (117,700 BTU/hr / 34.5 kW across 1,765 sq ft of Single Tempered Glass), 8,800 CFM exhaust shutter fan, and passive water barrels for 20×40 Ft High-Tunnel (Single Tempered Glass) at 50°F Delta-T (Freezing Winter).",
+    "btu": 117700,
+    "kw": 34.5,
+    "u_val": 1.13,
+    "cfm": 8800,
+    "date": "2026-12-10"
   }
 ]
