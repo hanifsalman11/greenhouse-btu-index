@@ -1747,5 +1747,38 @@
     "u_val": 1.13,
     "cfm": 8800,
     "date": "2026-12-10"
+  },
+  {
+    "greenhouse_name": "20×40 Ft High-Tunnel (Single Tempered Glass) at 65°F Delta-T (Sub-Zero Winter)",
+    "slug": "2040-ft-high-tunnel-single-tempered-glass-at-65f-delta-t-sub-zero-winter-btu-fan-calculator",
+    "title": "20×40 Ft High-Tunnel (Single Tempered Glass) at 65°F Delta-T (Sub-Zero Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (153,000 BTU/hr / 44.8 kW across 1,765 sq ft of Single Tempered Glass), 8,800 CFM exhaust shutter fan, and passive water barrels for 20×40 Ft High-Tunnel (Single Tempered Glass) at 65°F Delta-T (Sub-Zero Winter).",
+    "btu": 153000,
+    "kw": 44.8,
+    "u_val": 1.13,
+    "cfm": 8800,
+    "date": "2026-12-10"
+  },
+  {
+    "greenhouse_name": "20×40 Ft High-Tunnel (Double-Inflated 6-Mil Poly Film) at 35°F Delta-T (Mild Winter)",
+    "slug": "2040-ft-high-tunnel-double-inflated-6-mil-poly-film-at-35f-delta-t-mild-winter-btu-fan-calculator",
+    "title": "20×40 Ft High-Tunnel (Double-Inflated 6-Mil Poly Film) at 35°F Delta-T (Mild Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (51,000 BTU/hr / 14.9 kW across 1,765 sq ft of Double-Inflated 6-Mil Poly Film), 8,800 CFM exhaust shutter fan, and passive water barrels for 20×40 Ft High-Tunnel (Double-Inflated 6-Mil Poly Film) at 35°F Delta-T (Mild Winter).",
+    "btu": 51000,
+    "kw": 14.9,
+    "u_val": 0.7,
+    "cfm": 8800,
+    "date": "2026-12-10"
+  },
+  {
+    "greenhouse_name": "20×40 Ft High-Tunnel (Double-Inflated 6-Mil Poly Film) at 50°F Delta-T (Freezing Winter)",
+    "slug": "2040-ft-high-tunnel-double-inflated-6-mil-poly-film-at-50f-delta-t-freezing-winter-btu-fan-calculator",
+    "title": "20×40 Ft High-Tunnel (Double-Inflated 6-Mil Poly Film) at 50°F Delta-T (Freezing Winter) Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (72,900 BTU/hr / 21.4 kW across 1,765 sq ft of Double-Inflated 6-Mil Poly Film), 8,800 CFM exhaust shutter fan, and passive water barrels for 20×40 Ft High-Tunnel (Double-Inflated 6-Mil Poly Film) at 50°F Delta-T (Freezing Winter).",
+    "btu": 72900,
+    "kw": 21.4,
+    "u_val": 0.7,
+    "cfm": 8800,
+    "date": "2026-12-10"
   }
 ]
