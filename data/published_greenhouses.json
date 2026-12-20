@@ -1791,5 +1791,16 @@
     "u_val": 0.7,
     "cfm": 8800,
     "date": "2026-12-11"
+  },
+  {
+    "greenhouse_name": "What  Heater  8X6 Greenhouse Electric",
+    "slug": "what-heater-8x6-greenhouse-electric-btu-fan-calculator",
+    "title": "What  Heater  8X6 Greenhouse Electric Winter BTU Heater, U-Value & Exhaust Fan CFM Calculator (2026)",
+    "description": "Calculate exact winter heat loss (7,100 BTU/hr / 2.1 kW across 229 sq ft of 6mm/8mm Twin-Wall Polycarbonate), 400 CFM exhaust shutter fan, and passive water barrels for What  Heater  8X6 Greenhouse Electric.",
+    "btu": 7100,
+    "kw": 2.1,
+    "u_val": 0.58,
+    "cfm": 400,
+    "date": "2026-12-20"
   }
 ]
